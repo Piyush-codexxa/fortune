@@ -2,3 +2,6 @@
 .figma_*
 .figma_ws/
 figma_tools_temp/
+
+# Local SDK/tool installs
+.sdk/
