@@ -1,0 +1,4 @@
+# Local Figma extraction artifacts (generated during analysis)
+.figma_*
+.figma_ws/
+figma_tools_temp/
